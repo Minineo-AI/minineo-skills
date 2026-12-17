@@ -3,8 +3,17 @@
   "name": "com.minineo/minineo",
   "title": "Minineo",
   "description": "Read-only AI visibility, SEO and Google ranking data from your Minineo account.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://minineo.com/mcp/",
+  "icons": [
+    {
+      "src": "https://minineo.com/wp-content/themes/minineo-wordpress-theme/assets/images/minineo-mcp-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Minineo-AI/minineo-skills",
     "source": "github"
