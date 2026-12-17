@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "minineo": {
+      "type": "http",
+      "url": "https://app.minineo.com/mcp"
+    }
+  }
+}

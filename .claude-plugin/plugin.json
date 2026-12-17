@@ -1,0 +1,29 @@
+{
+  "name": "minineo",
+  "displayName": "Minineo",
+  "version": "1.1.0",
+  "description": "Free SEO and GEO skills for AI search (crawler access, page audits, llms.txt, schema, AI visibility checks, content refreshes), plus Minineo AI visibility and SEO data in Claude Code, read only.",
+  "author": {
+    "name": "Minineo",
+    "url": "https://minineo.com"
+  },
+  "homepage": "https://minineo.com/mcp/",
+  "keywords": [
+    "aeo",
+    "ai-search",
+    "ai-visibility",
+    "content",
+    "geo",
+    "llms-txt",
+    "robots-txt",
+    "schema",
+    "search-console",
+    "seo"
+  ],
+  "documentationUrl": "https://minineo.com/mcp/",
+  "supportUrl": "https://minineo.com/contact/",
+  "privacyPolicyUrl": "https://minineo.com/privacy-policy/",
+  "termsOfServiceUrl": "https://minineo.com/terms-of-service/",
+  "repository": "https://github.com/sanjaynegi9425/minineo-skills",
+  "license": "MIT"
+}

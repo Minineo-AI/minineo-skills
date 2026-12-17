@@ -1,0 +1,14 @@
+{
+  "name": "minineo",
+  "owner": {
+    "name": "Minineo",
+    "url": "https://minineo.com"
+  },
+  "plugins": [
+    {
+      "name": "minineo",
+      "source": "./",
+      "description": "Free SEO and GEO skills for AI search, plus Minineo AI visibility and SEO data in Claude Code, read only."
+    }
+  ]
+}

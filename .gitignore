@@ -1,0 +1,4 @@
+registry/
+*.pem
+*.hex
+.mcpregistry_*
