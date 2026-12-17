@@ -29,13 +29,13 @@ These need a Minineo account (the free plan works) and the connector, which is r
 With the [skills CLI](https://skills.sh), in any supported agent:
 
 ```bash
-npx skills add sanjaynegi9425/minineo-skills
+npx skills add Minineo-AI/minineo-skills
 ```
 
 As a Claude Code plugin, which also adds the Minineo connector:
 
 ```
-/plugin marketplace add sanjaynegi9425/minineo-skills
+/plugin marketplace add Minineo-AI/minineo-skills
 /plugin install minineo@minineo
 ```
 
