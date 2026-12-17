@@ -1,6 +1,6 @@
 ---
 name: weekly-ai-visibility-report
-description: Write a weekly AI visibility report for a website tracked in Minineo: how often AI assistants mention the brand, against which competitors, which sources they cite, and what to do next. Use when the user asks for a visibility report, a weekly or monthly summary, or how their brand is doing in AI search.
+description: Write a weekly AI visibility report for a website tracked in Minineo, covering how often AI assistants mention the brand, against which competitors, which sources they cite, and what to do next. Use when the user asks for a visibility report, a weekly or monthly summary, or how their brand is doing in AI search.
 ---
 
 # Weekly AI visibility report
